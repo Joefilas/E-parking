@@ -1,0 +1,23 @@
+28/11/2024 : over this weeek and next I will be working on mid-fidelity wireframes that represent my app UI
+Week commencing 07/04/2024: added user and owner dashboards
+
+Week commencing 14/04/2024:
+- Added oauth2 and add-car-park functionality
+- Replaced mock car park data with real ones
+- Added admin dashboard
+- Added functionality for role based access
+- Added security to endpoints
+- Added PayPal functionality
+
+Week commencing 21/04/2024:
+- Added car park metrics for owner dashboard
+- Added GPS functionality
+- Owners can edit car parks
+- Added logout functionality
+- Added Reccomendation Feature
+
+Week commencing 28/04/2024:
+- Added Unit Testing
+
+
+
